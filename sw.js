@@ -15,7 +15,8 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const u = new URL(req.url);
+  if (req.method !== 'GET' || u.origin !== location.origin || u.pathname.startsWith('/temporada-2027/')) return;
 
   // HTML: red primero (para ver el plan actualizado), caché si no hay señal
   if (req.mode === 'navigate') {

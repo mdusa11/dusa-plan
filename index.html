@@ -210,14 +210,56 @@ footer{margin-top:28px;text-align:center;font-size:12px;color:var(--faint)}
 @media (max-width:420px){.tabs a{padding:8px 12px;font-size:13.5px}}
 .tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tabs a{flex:none}
 @media (max-width:760px){.tabs{justify-content:flex-start}}
-body[data-tab="bk"] .wrap>*:not(#bk),body[data-tab="cg"] .wrap>*:not(#cg),body[data-tab="cl"] .wrap>*:not(#cl),body[data-tab="tl"] .wrap>*:not(#tl),body[data-tab="fk"] .wrap>*:not(#fk),body[data-tab="dusa"] #bk,body[data-tab="dusa"] #cg,body[data-tab="dusa"] #cl,body[data-tab="dusa"] #tl,body[data-tab="dusa"] #fk{display:none!important}
+body[data-tab="t27"] .wrap>*:not(#t27),body[data-tab="bk"] .wrap>*:not(#bk),body[data-tab="cg"] .wrap>*:not(#cg),body[data-tab="cl"] .wrap>*:not(#cl),body[data-tab="tl"] .wrap>*:not(#tl),body[data-tab="fk"] .wrap>*:not(#fk),body[data-tab="dusa"] #t27,body[data-tab="dusa"] #bk,body[data-tab="dusa"] #cg,body[data-tab="dusa"] #cl,body[data-tab="dusa"] #tl,body[data-tab="dusa"] #fk{display:none!important}
 .mlabel{font-size:14px;font-weight:800;text-transform:capitalize;margin:18px 0 8px}.mlabel:first-child{margin-top:0}.cell.blank{background:transparent}
 .calbig .grid7{gap:8px}@media(min-width:960px){.calbig .cell{aspect-ratio:1.35;font-size:14px}}
+
+/* Temporada 2027 (t27) */
+#t27{margin:22px 0 0}
+#t27 .t27-h{padding:6px 0 4px}
+#t27 .t27-h h1{font-size:clamp(30px,8vw,42px);line-height:1;letter-spacing:-.025em;font-weight:700}
+#t27 .t27-h h1 span{color:var(--bio)}
+#t27 .t27-sub{margin-top:8px;color:var(--muted);font-size:14.5px}
+#t27 .t27-brands{display:flex;gap:6px;margin-top:14px}
+#t27 .t27-brands button{flex:1 1 auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:9px 8px;border-radius:999px;font-weight:800;font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--surf);white-space:nowrap}
+#t27 .t27-brands i{width:14px;height:14px;border-radius:5px;flex:none}
+#t27 .t27-brands button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#t27 .t27-chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#t27 .t27-chips button{padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surf);font-size:13px;font-weight:700;color:var(--muted)}
+#t27 .t27-chips button b{color:var(--faint);font-weight:700;margin-left:3px}
+#t27 .t27-chips button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+#t27 .t27-chips button[aria-pressed="true"] b{color:#ffffffcc}
+#t27 .t27-chips button:disabled{opacity:.4;cursor:default}
+#t27 .t27-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:600px){#t27 .t27-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:900px){#t27 .t27-grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+#t27 .t27-cell{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--surf2);border:1px solid var(--line);box-shadow:var(--shadow);text-align:left;padding:0}
+#t27 .t27-cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#t27 .t27-meta{position:absolute;left:0;right:0;bottom:0;padding:34px 7px 7px;background:linear-gradient(to bottom,transparent,rgba(5,10,20,.72) 38%,rgba(5,10,20,.94));color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);font-size:11px;font-weight:700;line-height:1.25}
+#t27 .t27-meta b{display:block;font-size:13px}
+#t27 .t27-empty{padding:40px 0;text-align:center;color:var(--muted)}
+#t27-scrim{position:fixed;inset:0;z-index:100;background:rgba(5,10,20,.55);display:flex;align-items:flex-end;justify-content:center}
+#t27-sheet{background:var(--bg);color:var(--ink);width:100%;max-width:520px;max-height:94dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;border-radius:22px 22px 0 0;padding:10px 16px calc(24px + env(safe-area-inset-bottom));box-shadow:var(--shadow)}
+#t27-sheet .t27-grab{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 10px}
+#t27-sheet .t27-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+#t27-sheet .t27-nav button{width:40px;height:40px;border-radius:50%;background:var(--surf);border:1px solid var(--line);font-size:20px;font-weight:700}
+#t27-sheet .t27-nav button:disabled{opacity:.3}
+#t27-sheet .t27-pos{font-size:12.5px;color:var(--muted);font-weight:700}
+#t27-sheet .t27-nav .t27-x{font-size:16px}
+#t27-sheet video{display:block;width:100%;max-height:58dvh;aspect-ratio:9/16;object-fit:contain;background:#000;border-radius:14px;margin:0 auto}
+#t27-sheet h2{margin-top:14px;font-size:19px;line-height:1.25;letter-spacing:-.01em;overflow-wrap:anywhere;text-wrap:balance}
+#t27-sheet .t27-when{margin-top:4px;color:var(--muted);font-size:14px;font-weight:600}
+#t27-sheet .t27-cap{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surf)}
+#t27-sheet .t27-caphead{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;background:var(--surf2);font-size:12.5px;font-weight:700;color:var(--muted)}
+#t27-sheet .t27-caphead button{color:var(--blue);font-weight:700;font-size:12.5px;padding:2px 4px}
+#t27-sheet pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 "Avenir Next","SF Pro Text",system-ui,sans-serif;padding:12px;color:var(--ink)}
+#t27-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);font-size:14px;font-weight:600;padding:11px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:110}
+#t27-toast.on{opacity:1;transform:translateX(-50%)}
 </style>
 </head>
 <body>
 <nav class="tabs" id="tabs" aria-label="Marcas">
-  <a href="https://mdusa11.github.io/temporada-2027/" data-ext><i style="background:linear-gradient(135deg,#3090D5,#FF5D8F)"></i>Temporada 2027</a>
+  <a href="#t27" data-t="t27"><i style="background:linear-gradient(135deg,#3090D5,#FF5D8F)"></i>Temporada 2027</a>
   <a href="#dusa" data-t="dusa"><img src="img/medusa.png" alt="">Dusa</a>
   <a href="#bk" data-t="bk"><i style="background:linear-gradient(135deg,#4EA1FF,#FF5D8F)"></i>Blokku</a>
   <a href="#cg" data-t="cg"><i style="background:linear-gradient(135deg,#5b7cff,#ffd23f)"></i>Cumplegratis</a>
@@ -417,6 +459,18 @@ body[data-tab="bk"] .wrap>*:not(#bk),body[data-tab="cg"] .wrap>*:not(#cg),body[d
 #bk .mlabel{font-size:14px;font-weight:800;text-transform:capitalize;margin:18px 0 8px}#bk .mlabel:first-child{margin-top:0}#bk .cell.blank{background:transparent}
 #bk .calbig .grid7{gap:8px}@media(min-width:960px){#bk .calbig .cell{aspect-ratio:1.35;font-size:14px}}
 </style>
+
+<section id="t27" aria-labelledby="t27-h">
+  <header class="t27-h">
+    <h1 id="t27-h">Temporada <span>2027</span></h1>
+    <p class="t27-sub" id="t27-sub">Videos 3D, portadas y textos por marca.</p>
+  </header>
+  <div class="t27-brands" id="t27-brands" role="group" aria-label="Marcas"></div>
+  <div class="t27-chips" id="t27-chips" role="group" aria-label="Mes"></div>
+  <div class="t27-grid" id="t27-grid"></div>
+  <div id="t27-scrim" hidden><div id="t27-sheet" role="dialog" aria-modal="true" aria-label="Video"></div></div>
+  <div id="t27-toast"></div>
+</section>
 
 <section id="bk" aria-labelledby="bk-h">
   <div class="bk-head">
@@ -2781,7 +2835,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 </script>
 <script>
 (() => {
-  const pick = () => { const h = location.hash.slice(1); return h === 'bk' || h.startsWith('bk-') ? 'bk' : h === 'cg' || h.startsWith('cg-') ? 'cg' : h === 'cl' || h.startsWith('cl-') ? 'cl' : h === 'tl' || h.startsWith('tl-') ? 'tl' : h === 'fk' || h.startsWith('fk-') ? 'fk' : 'dusa'; };
+  const pick = () => { const h = location.hash.slice(1); return h === 'bk' || h.startsWith('bk-') ? 'bk' : h === 'cg' || h.startsWith('cg-') ? 'cg' : h === 'cl' || h.startsWith('cl-') ? 'cl' : h === 'tl' || h.startsWith('tl-') ? 'tl' : h === 'fk' || h.startsWith('fk-') ? 'fk' : h === 't27' || h.startsWith('t27-') ? 't27' : 'dusa'; };
   const go = () => { const t = pick(); document.body.dataset.tab = t;
     document.querySelectorAll('#tabs a').forEach(a => a.dataset.t === t ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     const center = () => { const bar = document.getElementById('tabs'), on = bar && bar.querySelector('a[aria-current]');
@@ -2790,6 +2844,87 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
     try { localStorage.setItem('dusaTab', t); } catch {} };
   if (!location.hash) { try { const t = localStorage.getItem('dusaTab'); if (t && t !== 'dusa') history.replaceState(null, '', '#' + t); } catch {} }
   addEventListener('hashchange', () => { go(); scrollTo(0, 0); }); go();
+})();
+</script>
+<script>
+(() => {
+const BASE = '/temporada-2027/';
+const BR = [['dusa','Dusa','linear-gradient(135deg,#3090D5,#8FD0FF)'],['bk','Blokku','linear-gradient(135deg,#4EA1FF,#FF5D8F)'],['cg','Cumplegratis','linear-gradient(135deg,#5b7cff,#ffd23f)']];
+const MES = [['2026-12','Dic'],['2027-01','Ene'],['2027-02','Feb'],['2027-03','Mar'],['2027-04','Abr'],['piloto','Piloto']];
+const MN = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const NET = {instagram:'Instagram',tiktok:'TikTok',youtube:'Título de YouTube'};
+const q = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ls = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+const url = p => BASE + p;
+let DATA = [], loaded = false, tab = ls.get('t27tab'), mes = ls.get('t27mes'), list = [], idx = -1;
+if (!BR.some(b => b[0] === tab)) tab = 'dusa';
+if (!MES.some(m => m[0] === mes)) mes = '2026-12';
+const short = it => it.fecha ? `${+it.fecha.slice(8)} ${MN[+it.fecha.slice(5,7)-1]}` : it.nn;
+const when = it => it.fecha ? `${it.dia} ${short(it)} · ${it.hora}` : 'Piloto';
+
+function drawNav() {
+  q('#t27-brands').innerHTML = BR.map(([id,n,g]) => `<button data-t27tab="${id}" aria-pressed="${id===tab}"><i style="background:${g}"></i>${n}</button>`).join('');
+  q('#t27-chips').innerHTML = MES.map(([k,n]) => { const c = DATA.filter(d => d.marca===tab && d.mes===k).length;
+    return `<button data-t27mes="${k}" aria-pressed="${k===mes}" ${c?'':'disabled'}>${n}<b>${c}</b></button>`; }).join('');
+}
+function drawGrid() {
+  drawNav();
+  list = DATA.filter(d => d.marca===tab && d.mes===mes);
+  const g = q('#t27-grid');
+  g.innerHTML = list.length ? list.map((it,i) => `<button class="t27-cell" data-t27i="${i}" aria-label="${esc(it.titulo)}"><img src="${url(it.portada)}" alt="" loading="lazy" decoding="async"><span class="t27-meta"><b>${it.fecha ? short(it) : 'Piloto'}</b>${it.fecha ? `${esc(it.dia)} · ${it.hora}` : esc(it.nn)}</span></button>`).join('') : '<p class="t27-empty">Sin videos aquí.</p>';
+  g.style.display = list.length ? '' : 'block';
+}
+function openSheet(i) {
+  if (i < 0 || i >= list.length) return;
+  idx = i; const it = list[i];
+  q('#t27-sheet').innerHTML = `<div class="t27-grab"></div>
+    <div class="t27-nav"><button data-t27nav="-1" aria-label="Anterior" ${i===0?'disabled':''}>‹</button><span class="t27-pos">${i+1} de ${list.length}</span><button data-t27nav="1" aria-label="Siguiente" ${i===list.length-1?'disabled':''}>›</button><button class="t27-x" data-t27close aria-label="Cerrar">✕</button></div>
+    <video src="${url(it.video)}" poster="${url(it.portada)}" controls playsinline preload="metadata"></video>
+    <h2>${esc(it.titulo)}</h2><p class="t27-when">${esc(it.marcaNombre)} · ${esc(when(it))}</p>` +
+    Object.entries(it.textos).map(([k,v]) => `<div class="t27-cap"><div class="t27-caphead"><span>${NET[k]||k}</span><button data-t27copy="${k}">Copiar</button></div><pre>${esc(v)}</pre></div>`).join('');
+  q('#t27-scrim').hidden = false; document.body.style.overflow = 'hidden'; q('#t27-sheet').scrollTop = 0;
+}
+function closeSheet() {
+  const v = q('#t27-sheet video'); if (v) { v.pause(); v.removeAttribute('src'); v.load(); }
+  q('#t27-scrim').hidden = true; q('#t27-sheet').innerHTML = ''; document.body.style.overflow = ''; idx = -1;
+}
+function toast(t) { const e = q('#t27-toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 1600); }
+async function copy(t) {
+  try { await navigator.clipboard.writeText(t); }
+  catch { const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch {} a.remove(); }
+  toast('Copiado');
+}
+q('#t27').addEventListener('click', e => {
+  const t = e.target.closest('[data-t27tab],[data-t27mes],[data-t27i],[data-t27nav],[data-t27close],[data-t27copy]');
+  if (!t) { if (e.target.id === 't27-scrim') closeSheet(); return; }
+  const d = t.dataset;
+  if (d.t27tab) { tab = d.t27tab; ls.set('t27tab', tab);
+    if (!DATA.some(x => x.marca===tab && x.mes===mes)) mes = (MES.find(m => DATA.some(x => x.marca===tab && x.mes===m[0])) || MES[0])[0];
+    ls.set('t27mes', mes); drawGrid(); }
+  else if (d.t27mes) { mes = d.t27mes; ls.set('t27mes', mes); drawGrid(); }
+  else if (d.t27i) openSheet(+d.t27i);
+  else if (d.t27nav) openSheet(idx + +d.t27nav);
+  else if (t.hasAttribute('data-t27close')) closeSheet();
+  else if (d.t27copy) copy(list[idx].textos[d.t27copy]);
+});
+addEventListener('keydown', e => { if (idx < 0) return; if (e.key === 'Escape') closeSheet(); else if (e.key === 'ArrowLeft') openSheet(idx-1); else if (e.key === 'ArrowRight') openSheet(idx+1); });
+addEventListener('hashchange', () => { if (idx >= 0) closeSheet(); });
+let sx = 0, sy = 0;
+q('#t27-sheet').addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+q('#t27-sheet').addEventListener('touchend', e => {
+  if (e.target.closest('video,pre')) return;
+  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) openSheet(idx + (dx < 0 ? 1 : -1));
+}, {passive:true});
+function load() {
+  if (loaded) return; loaded = true;
+  drawNav();
+  fetch(url('data.json')).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { DATA = d; q('#t27-sub').textContent = `${d.length} videos 3D, portadas y textos por marca.`; drawGrid(); })
+    .catch(() => { loaded = false; q('#t27-grid').style.display = 'block'; q('#t27-grid').innerHTML = '<p class="t27-empty">No se pudo cargar la temporada. Intenta de nuevo.</p>'; });
+}
+const chk = () => { const h = location.hash.slice(1); if (h === 't27' || h.startsWith('t27-')) load(); };
+addEventListener('hashchange', chk); chk();
 })();
 </script>
 </body>
